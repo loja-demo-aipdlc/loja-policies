@@ -1,0 +1,17 @@
+{
+  "componentId": "loja-web",
+  "name": "Tela da loja (escolha e carrinho)",
+  "kind": "frontend",
+  "product": "loja",
+  "squad": "checkout",
+  "serviceOwner": "github:missiodev",
+  "codeOwners": ["github:missiodev", "github:PedroLeale"],
+  "repository": "loja-web",
+  "paths": ["site/", "tests/", "acceptance/", "docs/"],
+  "nonRuntimePaths": ["tests/", "acceptance/", "docs/"],
+  "verificationPaths": ["acceptance/**"],
+  "deployers": ["checkout"],
+  "criticalJourneys": ["checkout"],
+  "riskMap": [],
+  "autonomy": { "R1": "draft-pr", "R2": "plan", "R3": "plan" }
+}
